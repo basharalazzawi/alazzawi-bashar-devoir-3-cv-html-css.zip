@@ -1,46 +1,257 @@
+@font-face {
+    font-family: "Raleway";
+    src: url(../fonts/Raleway-Light.ttf);
+}
+
+@font-face {
+    font-family: "Loto";
+    src: url(../fonts/Lato-Regular.ttf);
+}
+
+strong {
+    font-weight: bold;
+
+}
+
+strong,
+h1,
+h2,
+h3 {
+    font-family: 'Raleway';
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.list em {
+    font-style: normal;
+}
+
+p,
+small,
+span {
+    font-family: 'Loto';
+
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+}
+
+body {
+    font-family: "Loto";
+    color: #000000;
+}
+
+header,
+main,
+footer {
+    width: 1000px;
+    margin: auto;
+
+}
+
+
+
+/**** header *****/
+
 header {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     align-items: center;
     background-color: #17abb3;
-    width: 100%;
-    max-width: 1160px;
-    margin: auto;
+    padding: 20px;
 }
 
+header .photo img {
+    width: 130px;
+    height: 130px;
+    border: 4px white solid;
+    border-radius: 50%;
+}
+
+.photo img:hover {
+    cursor: zoom-in;
+}
+
+.container-infos {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+
+}
+
+.infos {
+    width: 350px;
+}
+
+.infos address div {
+    display: flex;
+    gap: 5px;
+    width: 150px;
+}
+
+strong,
 h1 {
-    color: #ffffff;
-    margin: 0px;
-
-}
-
-h2 {
-    color: #ffffff;
-    margin: 0px;
-
-}
-
-.photo-id {
-    width: 100px;
-    height: 100px;
-    border: #ffffff 4px solid;
-    border-radius: 50px 50px 50px 50px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    margin-left: 50px;
-   
+    color: white;
+    font-size: 20px;
+    padding: 16px;
 }
 
 
-.photo {
-    
-    width: 20px;
-    height: 20px;
+.infos {
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.infos address {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
 
 }
 
- a{
-    
-    color: #ffffff;
+.infos address a {
     text-decoration: none;
+
+}
+
+.infos address span {
+    color: white;
+    display: inline-block;
+
+}
+
+/*****main*****/
+
+main {
+    display: flex;
+
+}
+
+/*****aside****/
+aside {
+    background-color: #f8f3f3;
+    padding: 30px;
+    width: 300px;
+
+}
+
+aside section h2,
+section div h2 {
+    text-align: left;
+    color: #17abb3;
+    padding-bottom: 10px;
+    border-bottom: 1px lightgray solid;
+}
+
+aside section {
+    padding: 10px;
+}
+
+aside ul {
+    margin-top: 10px;
+}
+
+section .list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+
+.list li div {
+    color: #17abb3;
+}
+
+section .inside li {
+    list-style: inside;
+    list-style-type: square;
+    color: #17abb3;
+}
+
+.inside li span {
+    color: black;
+
+}
+
+/***** colonne droite****/
+
+article:hover {
+    border-left: 4px solid #17abb3;
+    background-color: #f8f3f3;
+}
+
+.right {
+    width: 700px;
+    padding: 30px;
+
+}
+
+h3 {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+h3 span {
+    color: #17abb3;
+}
+
+article {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+section small {
+    font-style: italic;
+
+}
+
+/**** footer ****/
+
+footer div img:hover {
+    opacity: 0.5;
+}
+
+footer {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #17abb3;
+    padding: 5px;
+
+}
+
+footer div {
+    width: 100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+footer div img {
+    width: 20px;
+}
+
+footer p {
+
+    color: #f8f3f3;
 }
